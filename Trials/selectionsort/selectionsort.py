@@ -8,3 +8,7 @@ def selection_sort(arr):
         arr[i], arr[min_index] = arr[min_index], arr[i]
 
     return arr
+
+array = [64, 34, 25, 12, 22, 11, 90]
+
+print(selection_sort(array))
